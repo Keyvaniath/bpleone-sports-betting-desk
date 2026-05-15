@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.~lock*
+tickets.json
+odds_snapshot.json
+.env
